@@ -1,11 +1,36 @@
 import { motion } from "framer-motion";
-import { Shield, FileText, Target, DollarSign, Mail, Phone, Globe, ArrowRight, } from "lucide-react";
+import {
+  Shield,
+  FileText,
+  Target,
+  DollarSign,
+  Mail,
+  Phone,
+  Globe,
+  ArrowRight,
+} from "lucide-react";
 
 const reasons = [
-  { icon: Shield, title: "Free Consultation", desc: "No-commitment initial meeting to understand your needs" },
-  { icon: FileText, title: "Contract-Based", desc: "Transparent cooperation with clear deliverables" },
-  { icon: Target, title: "Business-Oriented", desc: "Solutions tailored to your specific business goals" },
-  { icon: DollarSign, title: "Affordable Pricing", desc: "Transparent and competitive pricing for all services" },
+  {
+    icon: Shield,
+    title: "Free Consultation",
+    desc: "No-commitment initial meeting to understand your needs",
+  },
+  {
+    icon: FileText,
+    title: "Contract-Based",
+    desc: "Transparent cooperation with clear deliverables",
+  },
+  {
+    icon: Target,
+    title: "Business-Oriented",
+    desc: "Solutions tailored to your specific business goals",
+  },
+  {
+    icon: DollarSign,
+    title: "Affordable Pricing",
+    desc: "Transparent and competitive pricing for all services",
+  },
 ];
 
 const ContactPage = () => (
@@ -36,7 +61,9 @@ const ContactPage = () => (
           <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
             <r.icon className="h-5 w-5 text-primary" />
           </div>
-          <h4 className="mb-1 font-heading text-sm font-bold text-foreground">{r.title}</h4>
+          <h4 className="mb-1 font-heading text-sm font-bold text-foreground">
+            {r.title}
+          </h4>
           <p className="text-xs text-muted-foreground">{r.desc}</p>
         </motion.div>
       ))}
@@ -57,20 +84,29 @@ const ContactPage = () => (
       </p>
 
       <div className="mb-8 flex flex-wrap items-center justify-center gap-6">
-        <a href="https://t.me/devosoftuz" className="flex items-center gap-2 text-sm text-primary hover:text-blue-glow transition-colors">
+        <a
+          href="https://t.me/devosoftuz"
+          className="flex items-center gap-2 text-sm text-primary hover:text-blue-glow transition-colors"
+        >
           <Mail className="h-4 w-4" /> t.me/devosoftuz
         </a>
         <span className="flex items-center gap-2 text-sm text-primary">
           <Phone className="h-4 w-4" /> +998 93 327 91 37
         </span>
-        <a href="https://devosoft.uz/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-primary hover:text-blue-glow transition-colors">
+        <a
+          href="https://devosoft.uz/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 text-sm text-primary hover:text-blue-glow transition-colors"
+        >
           <Globe className="h-4 w-4" /> devosoft.uz
         </a>
       </div>
-
-      <button className="inline-flex items-center gap-2 rounded-xl bg-gradient-primary px-8 py-3 font-heading text-sm font-bold text-primary-foreground transition-transform hover:scale-105">
-        Contact Us <ArrowRight className="h-4 w-4" />
-      </button>
+      <a href="https://t.me/devosoftuz" target="_blank" rel="noopener noreferrer">
+        <button className="inline-flex items-center gap-2 rounded-xl bg-gradient-primary px-8 py-3 font-heading text-sm font-bold text-primary-foreground transition-transform hover:scale-105">
+          Contact Us <ArrowRight className="h-4 w-4" />
+        </button>
+      </a>
     </motion.div>
   </div>
 );
