@@ -45,7 +45,7 @@ const ContactPage = () => (
         Page 06
       </div>
       <h2 className="font-heading text-3xl font-extrabold text-foreground">
-        Why Choose <span className="text-gradient">Devsoft IT</span>
+        Why Choose <span className="text-gradient">Devsoft IT Company</span>
       </h2>
     </motion.div>
 

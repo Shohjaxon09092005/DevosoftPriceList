@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Cpu } from "lucide-react";
 import coverBg from "@/assets/cover-bg.jpg";
-
+import logo from '@/assets/favicon.png';
 const CoverPage = () => (
   <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden">
     <div
@@ -29,7 +29,7 @@ const CoverPage = () => (
         className="mb-6 flex items-center justify-center gap-3"
       >
         <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 glow-box">
-          <Cpu className="h-7 w-7 text-primary" />
+          <img src={logo} alt="Devosoft Logo" className="h-12 w-12" />
         </div>
       </motion.div>
 
@@ -39,7 +39,7 @@ const CoverPage = () => (
         transition={{ delay: 0.3 }}
         className="mb-2 font-heading text-6xl font-black tracking-tight text-foreground md:text-7xl"
       >
-        DEVOSOFT <span className="text-gradient">IT</span>
+        DEVOSOFT <span className="text-gradient">  IT COMPANY</span>
       </motion.h1>
 
       <motion.div
